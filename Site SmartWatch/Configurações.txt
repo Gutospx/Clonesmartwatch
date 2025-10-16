@@ -1,0 +1,4 @@
+Fonte = Arial
+para as partes em negrito use o font-weight: bold
+
+cor do botão: #7d00c6
